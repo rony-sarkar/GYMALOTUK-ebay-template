@@ -1,0 +1,1 @@
+# GYMALOTUK-ebay-template
